@@ -135,6 +135,26 @@
       .reveal-up { opacity: 1 !important; transform: none !important; transition: none !important; }
     }
   </style>
+  <!-- Aura FurnitureStore JSON-LD -->
+  <script id="aura-furniture-jsonld" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FurnitureStore",
+  "name": "Aura Furniture",
+  "url": "https://www.aurafurnitureshop.com",
+  "telephone": [
+    "+201118388380",
+    "+2033795840"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "14 May Bridge, Police Buildings, next to Carrot Market, Smouha",
+    "addressLocality": "Alexandria",
+    "addressCountry": "EG"
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Smouha%2014%20May%20Bridge%20Alexandria%20Egypt"
+}
+  </script>
 </head>
 <body class="antialiased selection:bg-aura-orange/20 selection:text-aura-green">
   <div id="scrollProgress"></div>
@@ -464,7 +484,7 @@
         </div>
 
         <div class="mt-8 pt-5 border-t border-white/15 flex flex-wrap gap-3">
-          <a href="https://maps.google.com/?q=Smouha+14+May+Bridge+Alexandria+Egypt" target="_blank" rel="noopener noreferrer"
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Smouha%2014%20May%20Bridge%20Alexandria%20Egypt" target="_blank" rel="noopener noreferrer"
              class="flex-1 text-center px-4 py-2.5 rounded-xl bg-white text-aura-green font-bold text-xs hover:bg-aura-cream transition" data-i18n="btnDirections">
             الاتجاهات على الخريطة
           </a>
@@ -529,6 +549,36 @@
             </button>
           </div>
         </form>
+      </div>
+    </div>
+  
+    <!-- Embedded Interactive Google Map — Smouha Showroom -->
+    <div id="aura-map-embed" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8">
+      <div class="bg-white rounded-2xl overflow-hidden border border-aura-sand shadow-sm">
+        <div class="px-6 py-4 border-b border-aura-sand flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-aura-orange" data-i18n="mapEyebrow">موقع المعرض</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-aura-green" data-i18n="mapTitle">
+              سموحة - كوبري 14 مايو - عمارات الشرطة بجوار كاروت ماركت، الإسكندرية
+            </h3>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Smouha%2014%20May%20Bridge%20Alexandria%20Egypt"
+             target="_blank" rel="noopener noreferrer"
+             class="px-4 py-2 rounded-xl bg-aura-green hover:bg-aura-greenDark text-white text-xs font-bold transition"
+             data-i18n="btnOpenFullMap">
+            فتح في خرائط جوجل ↗
+          </a>
+        </div>
+        <div class="w-full h-80 sm:h-96 bg-aura-cream">
+          <iframe
+            title="Aura Furniture Smouha Showroom Location"
+            src="https://maps.google.com/maps?q=Smouha%2014%20May%20Bridge%20Alexandria%20Egypt&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
       </div>
     </div>
   </section>
@@ -1638,6 +1688,9 @@
         lblLandline: 'التليفون الأرضي',
         lblEmail: 'البريد الإلكتروني',
         btnDirections: 'الاتجاهات على الخريطة',
+        mapEyebrow: 'موقع المعرض',
+        mapTitle: 'سموحة - كوبري 14 مايو - عمارات الشرطة بجوار كاروت ماركت، الإسكندرية',
+        btnOpenFullMap: 'فتح في خرائط جوجل ↗',
         btnChatNow: 'محادثة واتساب',
         formEyebrow: 'اطلب عرض سعر أو استشارة',
         formTitle: 'تواصل معنا مباشرة',
@@ -1745,6 +1798,9 @@
         lblLandline: 'Landline',
         lblEmail: 'Email',
         btnDirections: 'Get Directions',
+        mapEyebrow: 'Showroom Location',
+        mapTitle: 'Smouha - 14 May Bridge - Police Buildings next to Carrot Market, Alexandria',
+        btnOpenFullMap: 'Open in Google Maps ↗',
         btnChatNow: 'WhatsApp Chat',
         formEyebrow: 'Request a Quote',
         formTitle: 'Drop Us a Line',
